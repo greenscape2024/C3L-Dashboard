@@ -4,7 +4,7 @@
   "artifact": "APPDEPLOY_RUNTIME_EVIDENCE_BRIDGE",
   "version": "1.0",
   "status": "COLLECTED_FROM_AUTHORITATIVE_RUNTIME",
-  "collected_at": "2026-12-26T14:45:52.019Z",
+  "collected_at": "2026-12-26T14:54:49.963Z",
   "bridge_freshness_limit_seconds": 600,
   "source_runtime": {
     "app_id": "c3l-dashboard-prj-004-g04-runtime-candidate-j11l3t",
@@ -19,7 +19,7 @@
     "schema_pass": true,
     "freshness_pass": true,
     "zero_false_verified": true,
-    "readback_hash": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+    "readback_hash": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
     "anonymous_session_denied": true,
     "c2_denied": true,
     "security_text": "Security negatives: PASS"
@@ -34,7 +34,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -46,7 +46,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -58,7 +58,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -70,7 +70,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -82,7 +82,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -94,7 +94,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -106,7 +106,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -118,7 +118,7 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     },
     {
@@ -130,14 +130,14 @@
       "schema_pass": true,
       "freshness_pass": true,
       "evidence_scope": "AGGREGATE_9_OF_9",
-      "evidence_reference": "65b3ecbdc0843eadcbc732661c579c7af634c5e16843e21eec20e336e69be5a5",
+      "evidence_reference": "a877458df6177181e5d49c1ae8dbfdb359aa83c7a695b18a41562dcb803a105f",
       "permission_state": "READ_ONLY_PUBLIC_AGGREGATE"
     }
   ],
   "collector": {
     "workflow": "PRJ-004 G12 Collect AppDeploy Runtime Evidence",
-    "head_sha": "fac9f3323589c8c4f1bfa8c46926640904277a75",
-    "run_id": "51963168859",
+    "head_sha": "ac71f8c5d04405458a8096b33a262ca5b392e8f3",
+    "run_id": "51964179384",
     "acceptance_refresh": "G12_FINAL"
   },
   "production_promotion": false
